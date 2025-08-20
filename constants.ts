@@ -1,0 +1,20 @@
+
+export const REGIONS = [
+  "Littoral",
+  "Oueme nord",
+  "Oueme sud",
+  "Plateau",
+  "Atlantique nord",
+  "Atlantique sud",
+  "Mono",
+  "Mono sud",
+  "Mono nord",
+  "Couffo",
+  "Zou",
+  "Colline sud",
+  "Colline nord",
+  "Borgou",
+  "Atacora",
+  "Donga",
+  "Alibori",
+];
